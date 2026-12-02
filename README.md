@@ -33,7 +33,7 @@ Completed as part of the **EdVyro Data Analytics Internship – Final Capstone T
 | `Customer_Churn_Executive_Capstone.pptx` | Executive presentation |
 
 ## Dashboard
-**Looker Studio Dashboard:** [Add your published dashboard link here]
+**Looker Studio Dashboard:** [View Customer Churn Executive Dashboard](https://datastudio.google.com/reporting/55f83078-920e-4397-8148-bf7a2e4933f3)
 
 ## Recommendations
 - Introduce retention offers for month-to-month customers.
